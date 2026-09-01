@@ -105,5 +105,3 @@ This repository contains the **Software Test Plan** (Version 1.0) developed as p
 
 ---
 
-Would you like me to make a **shorter version**, or add sections like **Future Improvements**, **GitHub Folder Structure**, or **Executive Summary**?
-Just tell me your preference!
